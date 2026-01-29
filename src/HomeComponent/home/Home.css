@@ -1,0 +1,62 @@
+
+
+.header {
+  background-image: url('/paper-style-dynamic-lines-background_23-2149008629.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  
+}
+
+.card-contain{
+  background-color: gray;
+  text-align: center;
+  /* font-size: 30px; */
+  font-weight: 900;
+  color: white;
+ padding: 10px;
+  border-radius: 10px;
+  position: relative;
+  
+}
+
+
+
+.btn{
+  border-radius: 30px;
+background: #e0e0e0;
+box-shadow: inset 18px 18px 36px #3f1d1d,
+            inset -18px -18px 36px #ffffff;
+            color: #fff2f2;
+}
+
+.div-container{
+  background-color: green;
+}
+.contain {
+  font-family: 'Courier New', Courier, monospace;
+  width: 400px;
+  height: 150px;
+  box-sizing: border-box;
+  padding: 20px;
+  border-radius: 50px;
+background: #e0e0e0;
+box-shadow:  20px 20px 11px #989898,
+             -20px -20px 11px #ffffff;
+}
+.hero-div{
+    
+padding: 10px;
+background: #e0e0e0;
+box-shadow:  41px 41px 82px #696969,
+             -41px -21px 82px #ffffff;
+             
+}
+.img-div{
+ display: flex;
+ justify-content: center;
+padding: 10px;
+background: #e0e0e0;
+box-shadow:  41px 41px 82px #696969,
+             -41px -21px 82px #ffffff;
+}

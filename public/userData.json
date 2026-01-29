@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "name": "Rahim",
+        "email": "rahim@gmail.com",
+        "phone": "01712345678",
+        "age": 22,
+        "role": "User"
+    },
+    {
+        "id": 2,
+        "name": "Karim",
+        "email": "karim@gmail.com",
+        "phone": "01823456789",
+        "age": 25,
+        "role": "Admin"
+    },
+    {
+        "id": 3,
+        "name": "Hasan",
+        "email": "hasan@gmail.com",
+        "phone": "01934567890",
+        "age": 21,
+        "role": "User"
+    },
+    {
+        "id": 4,
+        "name": "Jamal",
+        "email": "jamal@gmail.com",
+        "phone": "01645678901",
+        "age": 28,
+        "role": "Moderator"
+    },
+    {
+        "id": 5,
+        "name": "Salma",
+        "email": "salma@gmail.com",
+        "phone": "01556789012",
+        "age": 23,
+        "role": "User"
+    },
+    {
+        "id": 6,
+        "name": "Nusrat",
+        "email": "nusrat@gmail.com",
+        "phone": "01767890123",
+        "age": 24,
+        "role": "User"
+    },
+    {
+        "id": 7,
+        "name": "Rafi",
+        "email": "rafi@gmail.com",
+        "phone": "01878901234",
+        "age": 26,
+        "role": "Admin"
+    },
+    {
+        "id": 8,
+        "name": "Mim",
+        "email": "mim@gmail.com",
+        "phone": "01989012345",
+        "age": 20,
+        "role": "User"
+    },
+    {
+        "id": 9,
+        "name": "Sabbir",
+        "email": "sabbir@gmail.com",
+        "phone": "01690123456",
+        "age": 27,
+        "role": "Moderator"
+    },
+    {
+        "id": 10,
+        "name": "Anika",
+        "email": "anika@gmail.com",
+        "phone": "01501234567",
+        "age": 22,
+        "role": "User"
+    }
+]

@@ -1,0 +1,12 @@
+
+
+
+.frame{
+    margin-top: 10px;
+    padding: 20px;
+ 
+background: #e0e0e0;
+box-shadow:  5px 5px 0px #6c6c6c,
+             -5px -5px 0px #ffffff;
+}
+

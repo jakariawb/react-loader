@@ -1,0 +1,41 @@
+
+
+[
+  {
+    "id": 1,
+    "name": "HTML",
+    
+    "programming": "Markup Language",
+    "framework": "None",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg",
+    "level": "Advanced",
+    "description": "Semantic HTML, SEO friendly structure, form handling"
+  },
+  {
+    "id": 2,
+    "name": "CSS",
+    "programming": "Style Sheet Language",
+    "framework": "Tailwind, DaisyUI",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg",
+    "level": "Advanced",
+    "description": "Responsive design, Flexbox, Grid, Tailwind, DaisyUI"
+  },
+  {
+    "id": 3,
+    "name": "JavaScript",
+    "programming": "Programming Language",
+    "framework": "Vanilla JS",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg",
+    "level": "Intermediate",
+    "description": "ES6, DOM manipulation, API fetch, async/await"
+  },
+  {
+    "id": 4,
+    "name": "React",
+    "programming": "JavaScript",
+    "framework": "React.js",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+    "level": "Intermediate",
+    "description": "Components, props, hooks, router, state management"
+  }
+]

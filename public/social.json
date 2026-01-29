@@ -1,0 +1,36 @@
+
+
+[
+  {
+    "id": 1,
+    "platform": "Facebook",
+    "username": "MD JAKARIA",
+    "link": "https://www.facebook.com/",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg",
+    "description": "Connect with me on Facebook"
+  },
+  {
+    "id": 2,
+    "platform": "LinkedIn",
+    "username": "MD JAKARIA",
+    "link": "https://www.linkedin.com/in/ja-jakaria-242b45366/",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg",
+    "description": "Professional profile and career updates"
+  },
+  {
+    "id": 3,
+    "platform": "GitHub",
+    "username": "MD JAKARIA",
+    "link": "https://github.com/jakariawb",
+    "icon": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
+    "description": "My projects and source code"
+  },
+  {
+    "id": 4,
+    "platform": "Instagram",
+    "username": "MD JAKARIA",
+    "link": "https://www.instagram.com/",
+    "icon": "https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg",
+    "description": "Follow me on Instagram"
+  }
+]
